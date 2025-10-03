@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Zeeshan Leghari  
 
-<!--
-**Zeeshan-leghari/Zeeshan-leghari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me  
+- 📖 Passionate about **Full-Stack Development**  
+- 🔭 Working with **Java, Spring Boot, React.js, Tailwind CSS, and Vite**  
+- 🌱 Learning **Node.js, MongoDB, and AI/ML**  
+- 💡 Interested in Cloud, modern web apps, and AI-powered solutions  
+- ⚡ Fun fact: I love coding late at night 🌙  
+
+---
+
+### 🛠️ Skills
+- **Backend:** Java, Spring Boot, REST APIs, MySQL  
+- **Frontend:** React.js, Tailwind CSS, HTML, CSS, JavaScript  
+- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Maven  
+- **Other:** Full-Stack Development, Responsive Design, UI/UX  
+
+---
+
+⭐️ From [Zeeshan-leghari](https://github.com/Zeeshan-leghari)
